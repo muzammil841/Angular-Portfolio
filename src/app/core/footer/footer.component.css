@@ -1,0 +1,41 @@
+.footer {
+  background-color: #0f0f0f;
+  color: #ddd;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.3px;
+}
+
+.footer h5, .footer h6 {
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.3rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #0d6efd; /* Bootstrap blue */
+  text-decoration: underline;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.text-muted {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.text-secondary {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+}

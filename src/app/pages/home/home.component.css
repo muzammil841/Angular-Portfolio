@@ -1,0 +1,34 @@
+.hero {
+  background-color: #686565; /* dark grey background like image */
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(255, 193, 7, 0.6);
+  transition: transform 0.4s ease;
+}
+
+.profile-pic img:hover {
+  transform: scale(1.05);
+}
+
+.text-warning {
+  color: #ffc107 !important;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ffca2c;
+  transform: translateY(-2px);
+}

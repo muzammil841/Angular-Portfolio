@@ -1,0 +1,109 @@
+<section class="about py-5" id="about">
+  <div class="container">
+    <!-- Title -->
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold text-primary">About Me</h2>
+      <p class="text-muted">
+        Get to know more about my journey, skills, and passion for development.
+      </p>
+    </div>
+
+    <!-- Profile & Info -->
+    <div class="row align-items-center">
+      <!-- Left -->
+      <div class="col-md-5 text-center mb-4 mb-md-0" data-aos="fade-right">
+        <img src="assets/images/my pic .jpg" alt="Profile" class="about-img shadow-lg" />
+      </div>
+
+      <!-- Right -->
+      <div class="col-md-7" data-aos="fade-left">
+        <h3 class="fw-semibold text-primary mb-3">I'm Muzammil</h3>
+        <p class="text-muted lead">
+          I’m a motivated and detail-oriented
+          <b>Full Stack Developer Trainee</b> skilled in
+          <b>Angular</b> for frontend and
+          <b>ASP.NET Core Web API</b> with <b>SQL Server</b> for backend.
+          I enjoy building visually appealing and functional web apps with clean,
+          maintainable code while staying updated with modern trends.
+        </p>
+
+        <!-- Skills Inline Section -->
+        <div class="row mt-4">
+          <ng-container *ngFor="let skill of skills">
+            <div class="col-md-6">
+              <div class="skill mb-3">
+                <div class="d-flex justify-content-between">
+                  <span>{{ skill.name }}</span>
+                  <span>{{ skill.percent }}%</span>
+                </div>
+                <div class="progress">
+                  <div
+                    class="progress-bar"
+                    [style.width]="skill.percent + '%'"
+                    [style.--percent]="skill.percent + '%'"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </ng-container>
+        </div>
+
+        <!-- Personal Info -->
+        <div class="personal-info mt-4">
+          <div class="row g-3">
+            <div class="col-sm-6"><p><strong>Birthday:</strong> 10 March 2004</p></div>
+            <div class="col-sm-6"><p><strong>Age:</strong> 20</p></div>
+            <div class="col-sm-6"><p><strong>Email:</strong> muzzipataha@gmail.com</p></div>
+            <div class="col-sm-6"><p><strong>Phone:</strong> +92 3171033760</p></div>
+            <div class="col-sm-6"><p><strong>Address:</strong> Korangi 1, Karachi</p></div>
+            <div class="col-sm-6"><p><strong>Degree:</strong> Intermediate</p></div>
+          </div>
+
+          <div class="mt-4">
+            <a href="assets/images/M.cv.pdf" class="btn btn-primary me-2" download>
+              <i class="fa fa-download me-1"></i> Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline-primary">
+              <i class="fa fa-paper-plane me-1"></i> Hire Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education & Experience -->
+    <div class="row mt-5">
+      <!-- Education -->
+      <div class="col-md-6" data-aos="fade-right">
+        <h4 class="fw-bold text-primary mb-3">Education</h4>
+        <div class="timeline shadow-sm p-3 rounded bg-white">
+          <div class="timeline-item mb-3">
+            <h5>Matriculation in Bio Science</h5>
+            <p class="text-muted mb-1">Al-Bakka Islamic Secondary School</p>
+            <small class="text-secondary"><i class="fa fa-calendar"></i> 2021 - 2022</small>
+          </div>
+          <div class="timeline-item">
+            <h5>Intermediate in Computer Science</h5>
+            <p class="text-muted mb-1">Govt. Degree Boys College Landhi 6</p>
+            <small class="text-secondary"><i class="fa fa-calendar"></i> 2023 - 2024</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="col-md-6" data-aos="fade-left">
+        <h4 class="fw-bold text-primary mb-3">Experience</h4>
+        <div class="timeline shadow-sm p-3 rounded bg-white">
+          <div class="timeline-item">
+            <h5>Persistent Solution (Software House)</h5>
+            <p class="text-muted mb-1">
+              Internship focused on Web & App Development using Angular and
+              ASP.NET Core.
+            </p>
+            <small class="text-secondary"><i class="fa fa-calendar"></i> 2023 - Present</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

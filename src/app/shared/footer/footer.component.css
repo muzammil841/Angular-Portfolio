@@ -1,0 +1,8 @@
+.footer a {
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: rgb(238, 241, 13);
+}

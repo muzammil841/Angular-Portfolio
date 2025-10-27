@@ -32,7 +32,7 @@ export class ContactComponent {
 
     emailjs.send(
       'service_11pzx9o',    
-      '__ejs-test-mail-service__',  
+      'template_jgjkqkk',  
       {
         from_name: this.formData.name,
         from_email: this.formData.email,
